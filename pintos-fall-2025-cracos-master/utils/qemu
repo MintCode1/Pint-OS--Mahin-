@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# PintOS expects a `qemu` binary, but Homebrew typically installs
+# architecture-specific executables (e.g., qemu-system-i386). This wrapper
+# just forwards all arguments so scripts that call `qemu` keep working.
+
+exec qemu-system-i386 "$@"
